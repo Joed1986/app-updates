@@ -9,10 +9,10 @@
     },
     "com.jruffini.AudioAI" : {
       "appleId" : "6829564758",
-      "build" : "261101.1852",
-      "expires" : "2027-01-30T23:54:42Z",
+      "build" : "261130.2317",
+      "expires" : "2027-03-01T04:19:40Z",
       "name" : "AudioAI",
-      "uploaded" : "2026-11-01T23:54:42Z"
+      "uploaded" : "2026-12-01T04:19:40Z"
     },
     "com.jruffini.Dial" : {
       "appleId" : "6833240702",
@@ -43,5 +43,5 @@
       "uploaded" : "2026-11-01T23:44:31Z"
     }
   },
-  "updated" : "2026-11-30T01:29:06Z"
+  "updated" : "2026-12-01T04:24:07Z"
 }
