@@ -28,6 +28,13 @@
       "name" : "Marquee Hub",
       "uploaded" : "2026-11-10T03:58:28Z"
     },
+    "com.jruffini.PhotoFrame" : {
+      "appleId" : "6843881624",
+      "build" : "261206.2328",
+      "expires" : "2027-03-07T04:30:50Z",
+      "name" : "Photo Frame",
+      "uploaded" : "2026-12-07T04:30:50Z"
+    },
     "com.jruffini.PlexBooks" : {
       "appleId" : "6819075804",
       "build" : "261101.1903",
@@ -43,5 +50,5 @@
       "uploaded" : "2026-11-01T23:44:31Z"
     }
   },
-  "updated" : "2026-12-06T17:13:15Z"
+  "updated" : "2026-12-07T04:33:47Z"
 }
