@@ -16,10 +16,10 @@
     },
     "com.jruffini.Dial" : {
       "appleId" : "6833240702",
-      "build" : "261206.1158",
-      "expires" : "2027-03-06T17:07:40Z",
+      "build" : "261208.48",
+      "expires" : "2027-03-08T05:52:31Z",
       "name" : "Dial Channels",
-      "uploaded" : "2026-12-06T17:07:40Z"
+      "uploaded" : "2026-12-08T05:52:31Z"
     },
     "com.jruffini.Marquee" : {
       "appleId" : "6832776123",
@@ -50,5 +50,5 @@
       "uploaded" : "2026-11-01T23:44:31Z"
     }
   },
-  "updated" : "2026-12-07T04:33:47Z"
+  "updated" : "2026-12-08T05:53:48Z"
 }
