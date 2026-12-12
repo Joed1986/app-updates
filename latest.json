@@ -48,7 +48,14 @@
       "expires" : "2027-01-30T23:44:31Z",
       "name" : "Plex Sync",
       "uploaded" : "2026-11-01T23:44:31Z"
+    },
+    "com.jruffini.RuffiniMusic" : {
+      "appleId" : "6846485224",
+      "build" : "261212.1223",
+      "expires" : "2027-03-12T17:25:13Z",
+      "name" : "Ruffini Music",
+      "uploaded" : "2026-12-12T17:25:13Z"
     }
   },
-  "updated" : "2026-12-08T05:53:48Z"
+  "updated" : "2026-12-12T17:30:05Z"
 }
