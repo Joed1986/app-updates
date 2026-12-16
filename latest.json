@@ -37,10 +37,10 @@
     },
     "com.jruffini.PlexBooks" : {
       "appleId" : "6819075804",
-      "build" : "261101.1903",
-      "expires" : "2027-01-31T00:06:05Z",
+      "build" : "261215.2124",
+      "expires" : "2027-03-16T02:26:49Z",
       "name" : "PlexBooks",
-      "uploaded" : "2026-11-02T00:06:05Z"
+      "uploaded" : "2026-12-16T02:26:49Z"
     },
     "com.jruffini.PlexSync" : {
       "appleId" : "6788565424",
@@ -57,5 +57,5 @@
       "uploaded" : "2026-12-12T18:30:40Z"
     }
   },
-  "updated" : "2026-12-12T18:35:02Z"
+  "updated" : "2026-12-16T02:31:06Z"
 }
