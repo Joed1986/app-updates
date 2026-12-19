@@ -30,10 +30,10 @@
     },
     "com.jruffini.NewiFlicks" : {
       "appleId" : "6849451049",
-      "build" : "261219.122",
-      "expires" : "2027-03-19T06:24:18Z",
+      "build" : "261219.127",
+      "expires" : "2027-03-19T06:29:08Z",
       "name" : "NewiFlicks",
-      "uploaded" : "2026-12-19T06:24:18Z"
+      "uploaded" : "2026-12-19T06:29:08Z"
     },
     "com.jruffini.PhotoFrame" : {
       "appleId" : "6843881624",
@@ -64,5 +64,5 @@
       "uploaded" : "2026-12-12T18:30:40Z"
     }
   },
-  "updated" : "2026-12-19T06:26:23Z"
+  "updated" : "2026-12-19T06:31:19Z"
 }
